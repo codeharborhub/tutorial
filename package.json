@@ -86,7 +86,7 @@
     "@docusaurus/types": "^3.9.2",
     "@types/node": "^24.6.2",
     "autoprefixer": "^10.4.24",
-    "dotenv": "^17.2.3",
+    "dotenv": "^18.0.10",
     "gh-pages": "^6.1.1",
     "lighthouse": "^12.1.0",
     "postcss": "^8.4.47",
